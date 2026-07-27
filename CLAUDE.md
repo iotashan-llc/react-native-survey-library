@@ -6,7 +6,7 @@ React Native rendering engine for the SurveyJS Form Library 2.x. Consumers impor
 - npm: `@iotashan-llc/react-native-survey-library` (scoped). Public GitHub under `iotashan-llc`. MIT.
 - Plan of record: `docs/IMPLEMENTATION-PLAN.md` (architecture decisions A1–A14, phases M0–M6, won't-support list). Read it before any task.
 - Reference checkouts (read-only): `../survey-library` (SurveyJS v2.5.33 monorepo — `packages/survey-core`, `packages/survey-react-ui`), `../surveyjs-doc-generator`.
-- Notion workflow: see `PROJECT-NOTION.md`. Tasks live in the unified Notion Tasks DB; advance Status as you work.
+- Linear workflow: see `PROJECT-LINEAR.md`. Tasks live in Linear (team IOT, project react-native-survey-library); advance Status as you work. (Notion retired 2026-07-27; `PROJECT-NOTION.md` kept for history only.)
 
 ## Architecture invariants (do not violate without updating the plan doc first)
 
