@@ -1,0 +1,13 @@
+team:
+  id: "da1f30e9-d65f-4148-8f25-ed1ca81c5266"
+  key: "IOT"
+  name: "Iotashan, LLC"
+project:
+  id: "909910c4-1262-46b8-b7f9-2202ea88562d"
+  name: "react-native-survey-library"
+issue_label_filter:
+  name: null
+archive_documents:
+  enabled: true
+  title_prefix: "OpenSpec:"
+  documents: {}
